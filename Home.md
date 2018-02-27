@@ -15,5 +15,30 @@ Two robots are currently being developed. The first robot "Morty's Mule" was use
 The second robot "Morty" will serve as the main platform for the RoboCup and is based on the rocker-bogie principle of the Mars Rovers [Curiosity](https://en.wikipedia.org/wiki/Curiosity_%28rover%29).
 One of the biggest advantages of this concept is its high off-road capability.
 
+### Morty's Mule
+
+To Do: Add description and images
+
+### Morty
+
+To Do: Add description and images
+
+## Repositories
+
+### Universal CAN Board
+
+Contains schematic, pcb layout and software of the francor's universal can board.
+See [universal_can_board](https://github.com/franc0r/universal_can_board).
+
+### CAD
+
+Computer aided design data of the robots of the rescue robot team FRANC0R.
+See [CAD](https://github.com/franc0r/CAD).
+
+### FRANCOR Simulation
+
+A ROS package that contains models and plugins for Gazbeo to simulate the francor's robots.
+See [francor_simulation](https://github.com/franc0r/francor_simulation)
+
 ## Contact Information
 Please send questions to [franc.or@mail.de](mailto:franc.or@mail.de)
