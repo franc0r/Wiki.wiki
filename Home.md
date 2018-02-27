@@ -18,10 +18,12 @@ One of the biggest advantages of this concept is its high off-road capability.
 ### Morty's Mule
 
 To Do: Add description and images
+![Mortys Mule](https://raw.githubusercontent.com/franc0r/Wiki/master/img/2017-12-02-Mortys-Mule.jpg)
 
 ### Morty
 
 To Do: Add description and images
+![Morty](https://raw.githubusercontent.com/franc0r/Wiki/master/img/2018-02-27-morty-01.jpg)
 
 ## Repositories
 
@@ -38,7 +40,7 @@ See [CAD](https://github.com/franc0r/CAD).
 ### FRANCOR Simulation
 
 A ROS package that contains models and plugins for Gazbeo to simulate the francor's robots.
-See [francor_simulation](https://github.com/franc0r/francor_simulation)
+See [francor_simulation](https://github.com/franc0r/francor_simulation).
 
 ## Contact Information
 Please send questions to [franc.or@mail.de](mailto:franc.or@mail.de)
