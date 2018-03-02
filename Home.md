@@ -6,7 +6,7 @@ We're a private rescue robot team, which was founded mid 2017 in Nuremberg, Germ
 | Name                | Function                                             |
 |---------------------|------------------------------------------------------|
 | Christian Merkl     | Electronic/PCB Engineering, Software Engineering     |
-| Martin Fees         | Embedde Software Engineering, Mechanical Engineering |
+| Martin Fees         | Embedded Software Engineering, Mechanical Engineering |
 | Michael Schmidpeter | Electronic Engineering, Software Engineering         |
 
 ## Robots
